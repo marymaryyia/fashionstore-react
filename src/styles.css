@@ -1,0 +1,7 @@
+:root { font-family: 'FiraGO', sans-serif; color: #0d0c0c; background: #F3EBDD; font-synthesis: none; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+::selection { background: #741923; color: #F3EBDD; }
