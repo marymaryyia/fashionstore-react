@@ -9,17 +9,20 @@ import Footer from './components/Footer';
 
 export default function App() {
   const [cartCount, setCartCount] = useState(0);
+
   const handleAddToBag = () => setCartCount((count) => count + 1);
 
-  return <>
-    <Navbar cartCount={cartCount} />
-    <main>
-      <Hero />
-      <CategorySection />
-      <ProductCatalog onAddToBag={handleAddToBag} />
-      <About />
-      <Contact />
-    </main>
-    <Footer />
-  </>;
+  return (
+    <>
+      <Navbar cartCount={cartCount} />
+      <main>
+        <Hero />
+        <CategorySection />
+        <ProductCatalog onAddToBag={handleAddToBag} />
+        <About />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  );
 }
