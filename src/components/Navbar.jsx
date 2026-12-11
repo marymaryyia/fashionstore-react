@@ -32,10 +32,22 @@ export default function Navbar({ cartCount }) {
 
         {/* --- Cart & Mobile Toggle --- */}
         <div className="flex items-center gap-3">
-          <a href="#api-products" aria-label="კალათა" className="relative flex h-10 w-10 items-center justify-center">
-            <span aria-hidden="true" className="text-xl">
-              ♧
-            </span>
+          <a
+            href="#api-products"
+            aria-label="კალათა"
+            className="relative flex h-10 w-10 items-center justify-center transition-colors hover:text-[#6e0f26]"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              className="h-5 w-5"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" d="M6 7h12l1 13H5L6 7Z" />
+              <path strokeLinecap="round" strokeLinejoin="round" d="M9 7V6a3 3 0 0 1 6 0v1" />
+            </svg>
             {cartCount > 0 && (
               <span className="absolute right-0 top-0 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#741923] px-1 text-[9px] text-white">
                 {cartCount}
